@@ -10,4 +10,4 @@ defaults:
   - scope: { path: "lower-draw-calls.md" }
     values:
       title: "How to lower draw calls in Godot 4, measured"
-      description: What eight common fixes really save in Godot 4, in Forward+ and in Compatibility, with a script to repeat the count.
+      description: What seven common fixes really save in Godot 4, in Forward+ and in Compatibility, with a script to repeat the count.
