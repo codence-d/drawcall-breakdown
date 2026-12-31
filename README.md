@@ -1,5 +1,7 @@
 # Draw Call Breakdown
 
+![The panel in the Godot editor, with a small town counted](media/1-editor.png)
+
 Godot tells you how many draw calls a frame has. This add-on tells you **where they come from**.
 
 It takes one thing after another out of the picture, draws the frame again and counts. Every number is a difference between two real frames of the renderer in use, so nothing is estimated.

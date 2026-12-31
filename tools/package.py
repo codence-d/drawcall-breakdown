@@ -2,7 +2,7 @@
 import pathlib, re, zipfile, hashlib
 root = pathlib.Path(__file__).parents[1]; src = root / "addons/drawcall_breakdown"
 version = re.search(r'version="(.+?)"', (src / "plugin.cfg").read_text("utf-8"))[1]
-assert (src / "LICENSE").read_bytes() == (root / "LICENSE").read_bytes() and (src / "README.md").read_bytes() == (root / "README.md").read_bytes()
+assert (src / "LICENSE").read_bytes() == (root / "LICENSE").read_bytes() and (src / "README.md").read_text("utf-8") == re.sub(r"!\[.*?\n\n", "", (root / "README.md").read_text("utf-8")) # only the picture is left out
 out = root / f"out/drawcall-breakdown-{version}.zip"; out.parent.mkdir(exist_ok=True)
 with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
     for f in sorted(p for p in src.rglob("*") if p.is_file()):
