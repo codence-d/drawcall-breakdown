@@ -8,6 +8,7 @@ It hides one thing after another, draws the frame again and counts. Nothing is e
 
 - **[Download it on itch.io](https://codence-d.itch.io/draw-call-breakdown)**, or take the [source on GitHub](https://github.com/codence-d/drawcall-breakdown). Free, MIT. Godot 4.5 to 4.8.
 - **[How to lower draw calls in Godot 4](lower-draw-calls.md):** what each fix saves, measured on one small scene, with the script.
+- **[A smaller Godot 4 web export](smaller-web-export.md):** see what fills your `.pck`. Ours went from 67.9 to 37.1 MB.
 - **[See what draw calls do, in your browser](https://codence-d.itch.io/draw-call-town):** one click switches a town between 5,947 draw calls and 160.
 
 Tested on Windows with Forward+, Mobile and Compatibility. Not tested on Linux or macOS.

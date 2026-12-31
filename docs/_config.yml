@@ -11,3 +11,7 @@ defaults:
     values:
       title: "How to lower draw calls in Godot 4, measured"
       description: What seven common fixes really save in Godot 4, in Forward+ and in Compatibility, with a script to repeat the count.
+  - scope: { path: "smaller-web-export.md" }
+    values:
+      title: "A smaller Godot 4 web export: what is in your .pck"
+      description: A short Python script that lists what fills a Godot .pck, and the two settings that took ours from 67.9 to 37.1 MB.
