@@ -51,3 +51,5 @@ MIT, copyright 2026 MetaBuff. Free for any use, also commercial. The text is in 
 ## Related
 
 MetaBuff also makes DrawFold, a paid add-on for Godot that merges static objects: https://codence-d.itch.io/drawfold. Draw Call Breakdown is complete without it.
+
+To see what draw calls do to a scene before you install anything, there is a free demo that runs in the browser: https://codence-d.itch.io/draw-call-town. One click switches a town between 5,947 draw calls and 160.
