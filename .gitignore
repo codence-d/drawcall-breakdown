@@ -1,0 +1,11 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Built package and logs
+/out/
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
