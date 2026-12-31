@@ -36,7 +36,7 @@ Godot 4.8 on Windows, 31 December 2026. In Godot 4.5 the start is 1,275, because
 
 Fewer draw calls only help if the processor is your limit. Open Godot's Visual Profiler and look at the CPU and GPU times. If the GPU takes longer, start with resolution, transparent materials and light instead.
 
-These numbers are for one scene made of boxes. For yours, [Draw Call Breakdown](../README.md) shows which lights and objects cost the most, from the view you choose. It is free and MIT.
+These numbers are for one scene made of boxes. For yours, [Draw Call Breakdown](index.md) shows which lights and objects cost the most, from the view you choose. It is free and MIT.
 
 ## Run it
 

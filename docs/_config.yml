@@ -1,0 +1,13 @@
+title: Draw Call Breakdown
+description: A free, open source add-on for Godot 4 that shows which lights and objects your draw calls come from.
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-sitemap
+defaults:
+  - scope: { path: "index.md" }
+    values:
+      title: "Draw Call Breakdown: where your Godot 4 draw calls come from"
+  - scope: { path: "lower-draw-calls.md" }
+    values:
+      title: "How to lower draw calls in Godot 4, measured"
+      description: What eight common fixes really save in Godot 4, in Forward+ and in Compatibility, with a script to repeat the count.
