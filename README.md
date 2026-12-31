@@ -22,6 +22,8 @@ Select a row to select its objects in the scene and to read how to lower its num
 
 Your scene is not changed: things are hidden in the renderer only and shown again before the editor does anything else, and nothing is added to the undo history. A GridMap is hidden through its own Visible property for that moment.
 
+New to this? [How to lower draw calls in Godot 4](https://github.com/codence-d/drawcall-breakdown/blob/main/docs/lower-draw-calls.md) shows what each fix saves, measured on one small scene.
+
 ## Good to know
 
 - **The numbers are for one view.** What the camera does not see costs little or nothing. Count from two or three places.
