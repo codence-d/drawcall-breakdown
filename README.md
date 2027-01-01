@@ -37,13 +37,12 @@ New to this? [How to lower draw calls in Godot 4](https://github.com/codence-d/d
 
 Tested in Godot 4.5, 4.6.3, 4.7.2 and 4.8 on Windows, with the Forward+, Mobile and Compatibility renderers. Not tested on Linux or macOS.
 
-## How it was made: use of AI
+## Made and maintained by MetaBuff
 
-This add-on was made by MetaBuff with Claude, an AI model by Anthropic.
+MetaBuff develops, tests and maintains this add-on, and answers for what this page says.
 
-- **Code, tests and documentation:** written by the AI, following the owner's instructions and decisions.
 - **How it was checked:** tests compare the counts with a scene that can be counted by hand, in four Godot versions and three renderers. They also follow the advice and check that the number falls. You can run them yourself; the source has the instructions in `tests/README.md`.
-- **Pictures, also the thumbnail:** real captures of the add-on in the Godot editor, not generated images. The town in them was also built with scripts written by the AI, and is not included.
+- **Use of AI:** the code, the tests and the documentation were written with AI tools. The pictures, also the thumbnail, are real captures of the add-on in the Godot editor. The town in them was built with scripts, also written with AI tools, and is not included.
 - **The add-on itself uses no AI.** It does not go online and sends nothing.
 
 ## Licence

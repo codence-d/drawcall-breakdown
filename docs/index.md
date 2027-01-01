@@ -13,4 +13,4 @@ It hides one thing after another, draws the frame again and counts. Nothing is e
 
 Tested on Windows with Forward+, Mobile and Compatibility. Not tested on Linux or macOS.
 
-Made by MetaBuff with Claude, an AI model by Anthropic. [How it was made and checked](https://github.com/codence-d/drawcall-breakdown#how-it-was-made-use-of-ai). MetaBuff also makes [DrawFold](https://codence-d.itch.io/drawfold), a paid add-on that merges static objects, and [FileFold](https://codence-d.github.io/filefold/), a free fix for web games with more than 1,000 files.
+Made and maintained by MetaBuff. [How it was made and checked](https://github.com/codence-d/drawcall-breakdown#made-and-maintained-by-metabuff). MetaBuff also makes [DrawFold](https://codence-d.itch.io/drawfold), a paid add-on that merges static objects, and [FileFold](https://codence-d.github.io/filefold/), a free fix for web games with more than 1,000 files.
